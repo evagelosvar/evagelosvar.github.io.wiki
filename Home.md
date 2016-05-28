@@ -1,4 +1,4 @@
-The tcLTS (tiny core linux terminal server) requires the following subsystems:
+The tcLTA (tiny core linux terminal application) requires the following subsystems:
 
 
 1) IPXE to get from Ubuntu (or other distro) web server via http the image of TinyCore 
@@ -13,7 +13,7 @@ The whole system is extremely fast for the thin client ( extremely fast because 
 
 I tried to keep the simplicity of the system, the application is for education (schools ) labs. So the security is not a priority issue for me.
 
-The system as you can see is modulated, so anyone can change things as far as he understands it.
+The system as you can see is modulated, so anyone can change things to it as far as he understands it.
 
 
 
