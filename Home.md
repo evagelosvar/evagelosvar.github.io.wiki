@@ -3,7 +3,7 @@ The tcLTA (tiny core linux terminal application) requires the following subsyste
 
 1) [IPXE](https://github.com/evagelosvar/evagelosvar.github.io/wiki/ipxe) to get from Ubuntu (or other distro) web server via http the image of TinyCore.
 
-2) Portable Web Server from [yellowsoft](http://www.yellosoft.us/pinky) (Pinky web server written in ruby)
+2) Portable Web Server from yellowsoft (http://www.yellosoft.us/pinky) (Pinky web server written in ruby)
 
 3) TinyCore v3.84 (Xvesa) as thin client telnets to Ubuntu telnet server and forwards the display to thin client (TinyCore)
 
