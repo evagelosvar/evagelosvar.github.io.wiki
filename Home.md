@@ -9,7 +9,7 @@ The tcLTA (tiny core linux terminal application) requires the following subsyste
 
 4) Telnet Server xined telnetd
 
-5) Ubuntu (or other distro) + Telnet (from 4) + WebServer (from 3) (I used Ubuntu for implementation) and for this reason i refer to Ubuntu
+5) Ubuntu (or other distro) + Telnet (from 4) + WebServer (from 2) (I used Ubuntu for implementation) and for this reason i refer to Ubuntu
 
 
 The system does not forward all the desktop (even this is possible also) but only the specific programs that the thin client want to run. This is done by forwarding from Ubuntu to thin client only the LXDE panel ( or other panels ). From the panel the thin client can run whatever program wishes and saves to the server.
