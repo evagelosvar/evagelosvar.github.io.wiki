@@ -1,5 +1,5 @@
 
-## IPXE Configuration
+### IPXE Configuration
 The IPXE Configuration is used with a floppy disk 1.44 or usb stick. It is also possible to create an iso for CD or DVD.
 
 The benefit using a disk or usb is that you can control easily the ipxe scripts, specificaly the script.ipxe.
@@ -15,6 +15,6 @@ You can download syslinux executable from ---
 
 3) Insert the diskette to the computer and boot it.
 
-## Tinycore and WebServer Configuraion
+### Tinycore and WebServer Configuraion
 
-## Telnet Configuration
+### Telnet Configuration
