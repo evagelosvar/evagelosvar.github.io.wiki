@@ -1,7 +1,7 @@
 The tcLTA (tiny core linux terminal application) requires the following subsystems:
 
 
-1) [IPXE](https://github.com/evagelosvar/evagelosvar.github.io/wiki/ipxe) to get from Ubuntu (or other distro) web server via http the image of TinyCore.
+1) IPXE (http://ipxe.org/) to get from Ubuntu (or other distro) web server via http the image of TinyCore.
 
 2) Portable Web Server from yellowsoft (http://www.yellosoft.us/pinky) (Pinky web server written in ruby)
 
@@ -19,7 +19,6 @@ The whole system is extremely fast for the thin client ( extremely fast because 
 I tried to keep the simplicity of the system, the application is for education (schools ) labs. So the security is not a priority issue for me.
 
 The system as you can see is modulated, so anyone can change things to it as far as he understands it.
-
 
 
 
