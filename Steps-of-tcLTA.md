@@ -31,18 +31,31 @@ Create file telnet and put in /etc/xinetd.d
 sudo nano /etc/xinetd.d/telnet (or sudo gedit /etc/xinetd.d/telnet)
 
 `# default: on`
+
 `# description: The telnet server serves telnet sessions; it uses`
+
 `# unencrypted username/password pairs for authentication.`
+
 `service telnet`
+
 `{`
+
 `disable = no`
+
 `flags = REUSE`
+
 `socket_type = stream`
+
 `wait = no`
+
 `user = root`
+
 `server = /usr/sbin/in.telnetd`
+
 `log_on_failure += USERID`
+
 `}`
+
 Restart xinetd service
 
 sudo service xinetd restart
