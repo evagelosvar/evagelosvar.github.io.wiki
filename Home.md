@@ -1,11 +1,15 @@
 The tcLTA (tiny core linux terminal application) requires the following subsystems:
 
 
-1) [IPXE](https://github.com/evagelosvar/evagelosvar.github.io/wiki/ipxe) to get from Ubuntu (or other distro) web server via http the image of TinyCore 
+1) [IPXE](https://github.com/evagelosvar/evagelosvar.github.io/wiki/ipxe) to get from Ubuntu (or other distro) web server via http the image of TinyCore.
 
-2) TinyCore (Xvesa) as thin client telnets to Ubuntu telnet server and forwards the display to thin client (TinyCore)
+2) Portable Web Server from [yellowsoft](http://www.yellosoft.us/pinky) 
 
-3) Ubuntu (or other distro) + Telnet + WebServer (I used Ubuntu for implementation) and for this reason i refer to Ubuntu
+3) TinyCore (Xvesa) as thin client telnets to Ubuntu telnet server and forwards the display to thin client (TinyCore)
+
+4) Ubuntu (or other distro) + Telnet + WebServer (I used Ubuntu for implementation) and for this reason i refer to Ubuntu
+
+5)
 
 The system does not forward all the desktop (even this is possible also) but only the specific programs that the thin client want to run. This is done by forwarding from Ubuntu to thin client only the LXDE panel ( or other panels ). From the panel the thin client can run whatever program wishes and saves to the server.
 
