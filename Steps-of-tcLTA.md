@@ -7,7 +7,7 @@ Change the IP of the web server you have the distro of tinycore(bzImage, core.gz
 Steps using a windowsXP computer
 1) Format a diskette and put syslinux on it with the command
 
-syslinux a:
+> syslinux a:
 
 You can download syslinux executable from ---
 
@@ -28,45 +28,48 @@ sudo apt-get install xinetd telnetd
 
 Create file telnet and put in /etc/xinetd.d
 
-sudo nano /etc/xinetd.d/telnet (or sudo gedit /etc/xinetd.d/telnet)
+> `sudo nano /etc/xinetd.d/telnet (or sudo gedit /etc/xinetd.d/telnet)`
 
-`# default: on`
-`# description: The telnet server serves telnet sessions; it uses`
+The following lines
 
-`# unencrypted username/password pairs for authentication.`
+> `# default: on`
 
-`service telnet`
+> `# description: The telnet server serves telnet sessions; it uses`
 
-`{`
+> `# unencrypted username/password pairs for authentication.`
 
-`disable = no`
+> `service telnet`
 
-`flags = REUSE`
+> `{`
 
-`socket_type = stream`
+> `disable = no`
 
-`wait = no`
+> `flags = REUSE`
 
-`user = root`
+> `socket_type = stream`
 
-`server = /usr/sbin/in.telnetd`
+> `wait = no`
 
-`log_on_failure += USERID`
+> `user = root`
 
-`}`
+> `server = /usr/sbin/in.telnetd`
+
+> `log_on_failure += USERID`
+
+> `}`
 
 Restart xinetd service
 
-sudo service xinetd restart
+> `sudo service xinetd restart`
 
 In xinetd.conf you have includedir /etc/xinetd.d and don't need line
 
-telnet      stream  tcp nowait  telnetd /usr/sbin/tcpd  /usr/sbin/in.telnetd
+> `telnet      stream  tcp nowait  telnetd /usr/sbin/tcpd  /usr/sbin/in.telnetd`
 
 erase it.
 
 In telnet file you can add more option like:
 
-only_from = 192.168.120.0/24 #Only users in 192.168.120.0 can access to
-only_from = .bob.com #allow access from bob.com
-no_access = 192.168.120.{101,105} #not allow access from the two IP.
+> `only_from = 192.168.120.0/24 #Only users in 192.168.120.0 can access to`
+> `only_from = .bob.com #allow access from bob.com`
+> `no_access = 192.168.120.{101,105} #not allow access from the two IP.`
