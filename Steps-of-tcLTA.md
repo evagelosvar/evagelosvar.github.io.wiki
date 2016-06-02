@@ -31,7 +31,6 @@ Create file telnet and put in /etc/xinetd.d
 sudo nano /etc/xinetd.d/telnet (or sudo gedit /etc/xinetd.d/telnet)
 
 `# default: on`
-
 `# description: The telnet server serves telnet sessions; it uses`
 
 `# unencrypted username/password pairs for authentication.`
